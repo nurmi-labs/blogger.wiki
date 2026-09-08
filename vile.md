@@ -10,8 +10,8 @@
 
 `^O dd` = delete the current line
 
-`^O yy` = yank the current line
-
 `^O >>` = indent the current line
+
+`^O yy` = yank the current line
 
 [vile](https://invisible-island.net/vile/)
