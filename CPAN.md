@@ -4,7 +4,6 @@ A `~/.cpan/CPAN/MyConfig.pm` file.
 
 
 ```
-
 $CPAN::Config = {
   'allow_installing_module_downgrades' => q[ask/no],
   'allow_installing_outdated_dists' => q[ask/no],
@@ -54,7 +53,7 @@ $CPAN::Config = {
   'prefer_installer' => q[MB],
   'prefs_dir' => q[/home/eric/.cpan/prefs],
   'prerequisites_policy' => q[follow],
-  'recommends_policy' => q[1],
+  'recommends_policy' => q[0],
   'scan_cache' => q[atstart],
   'shell' => q[/bin/bash],
   'show_unparsable_versions' => q[0],
